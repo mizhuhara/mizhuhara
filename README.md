@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 Saya adalah mahasiswa Informatika yang berfokus pada pengembangan aplikasi web dan mobile. Saya memiliki minat besar dalam menciptakan antarmuka pengguna yang bersih dan efisien dengan mengutamakan pengalaman pengguna yang intuitif. Saat ini, saya aktif memperdalam keterampilan dalam pengembangan full-stack dan terus mengeksplorasi teknik optimasi alur kerja dalam pemrograman. Saya sangat terbuka untuk berkolaborasi dalam proyek pengembangan perangkat lunak yang menantang. Silakan hubungi saya untuk berdiskusi seputar teknologi web, pengembangan mobile, maupun optimasi sistem.
 
 
