@@ -1,15 +1,62 @@
+<div align="center">
 
-Saya adalah mahasiswa Informatika yang berfokus pada pengembangan aplikasi web dan mobile. Saya memiliki minat besar dalam menciptakan antarmuka pengguna yang bersih dan efisien dengan mengutamakan pengalaman pengguna yang intuitif. Saat ini, saya aktif memperdalam keterampilan dalam pengembangan full-stack dan terus mengeksplorasi teknik optimasi alur kerja dalam pemrograman. Saya sangat terbuka untuk berkolaborasi dalam proyek pengembangan perangkat lunak yang menantang. Silakan hubungi saya untuk berdiskusi seputar teknologi web, pengembangan mobile, maupun optimasi sistem.
+# Kazuya
 
+**Informatics Student · Full-Stack Web & Mobile Developer**
 
-# 💻 Tech Stack:
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mizhuhara&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mizhuhara&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mizhuhara&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+Membangun aplikasi web dan mobile dengan antarmuka bersih, terstruktur, dan fokus pada pengalaman pengguna.  
+Aktif mengeksplorasi ekosistem Laravel, Next.js, Flutter, serta *computer vision* dengan Python.
+
+<br />
+
+<a href="https://github.com/mizhuhara?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-26-161b22?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d1117" alt="Repositories" />
+</a>
+<a href="https://github.com/mizhuhara?tab=followers">
+  <img src="https://img.shields.io/github/followers/mizhuhara?label=Followers&style=flat-square&color=161b22&labelColor=0d1117&logo=github&logoColor=58a6ff" alt="Followers" />
+</a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mizhuhara&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Proyek Pilihan
+
+| Proyek | Deskripsi | Tech Stack |
+| :--- | :--- | :--- |
+| **[FoodRescue](https://github.com/mizhuhara/FoodRescue)** | Platform *mobile-first* untuk mengurangi *food waste* dengan menghubungkan restoran/UMKM penyedia makanan berlebih dengan pelanggan. | `Laravel` `Flutter` `Dart` |
+| **[LUMORA](https://github.com/mizhuhara/LUMORA)** | Web portofolio terkurasi dengan sistem sinkronisasi proyek otomatis dari GitHub. | `Next.js` `TypeScript` `Tailwind` |
+| **[caturMC](https://github.com/mizhuhara/caturMC)** | Deteksi bidak dan pemetaan papan catur *real-time* berbasis *computer vision* dan webcam. | `Python` `YOLO` |
+| **[KaryaLokal](https://github.com/mizhuhara/KaryaLokal)** | Platform *Handmade Indonesia* untuk menampilkan dan memasarkan produk kerajinan lokal. | `Laravel` `Tailwind` `MySQL` |
+| **[ITHUB](https://github.com/mizhuhara/ITHUB)** | Website kolaborasi dan etalase proyek untuk tim IndoTech. | `Laravel` `Blade` |
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=laravel,php,nextjs,ts,js,flutter,dart,py,tailwind,bootstrap,mysql,sqlite,git,figma&perline=7" alt="Tech Stack" />
+
+</div>
+
+---
+
+### GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=mizhuhara&show_icons=true&include_all_commits=true&bg_color=00000000&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mizhuhara&layout=compact&bg_color=00000000&border_color=30363d&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=mizhuhara&background=00000000&border=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=58a6ff&sideNums=8b949e&dates=8b949e" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Terbuka untuk kolaborasi proyek web, mobile, dan optimasi sistem.</sub>
+</div>
